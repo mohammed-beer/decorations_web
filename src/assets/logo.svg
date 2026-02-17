@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" fill="none">
+  <!-- Geometric Symbol -->
+  <path d="M30 20 L50 20 L50 80 L30 80 Z" fill="#dba61f"/>
+  <path d="M55 20 L75 20 L75 60 L55 60 Z" fill="#dba61f" opacity="0.8"/>
+  <path d="M80 20 L100 20 L100 40 L80 40 Z" fill="#dba61f" opacity="0.6"/>
+  
+  <!-- Text -->
+  <text x="120" y="65" font-family="'Manrope', sans-serif" font-size="48" font-weight="bold" fill="#000000">مكتبة</text>
+  <circle cx="260" cy="65" r="5" fill="#dba61f"/>
+</svg>
